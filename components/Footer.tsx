@@ -57,7 +57,7 @@ export const Footer = () => {
         </div>
 
         <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center pt-6 border-t border-[var(--line)] font-mono text-[11px] text-[var(--muted)] tracking-[0.04em] gap-4">
-          <div>© 2026 ZeroKnow Technologies Pvt. Ltd. · CIN: TBU on incorporation</div>
+          <div>© 2026 ZEROKNOW TECHNOLOGIES PVT. LTD. · CIN: U62090CT2026PTC020346</div>
           <div className="flex flex-wrap gap-6">
             <span className="inline-flex items-center gap-2 before:content-[''] before:w-1.5 before:h-1.5 before:rounded-full before:bg-[var(--accent)] before:shadow-[0_0_8px_var(--accent)]">Built in India</span>
             <span className="inline-flex items-center gap-2 before:content-[''] before:w-1.5 before:h-1.5 before:rounded-full before:bg-[var(--accent)] before:shadow-[0_0_8px_var(--accent)]">Indian servers</span>
