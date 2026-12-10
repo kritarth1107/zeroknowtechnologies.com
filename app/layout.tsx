@@ -12,33 +12,28 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+const description =
+  "Zeroknow Technologies Private Limited is a product studio in India. We build privacy-first software and AI products, including Mahaaan and Bhoo. DoqSeal is a past product.";
+
 export const metadata: Metadata = {
   title: {
-    default: "ZeroKnow Technologies | Privacy-first Software & AI Infrastructure",
-    template: "%s | ZeroKnow Technologies"
+    default: "Zeroknow Technologies | Privacy-first software & AI products",
+    template: "%s | Zeroknow Technologies",
   },
-  description: "Cryptographically secure, AI-native software for Indian professionals and enterprises. Zero-knowledge architecture, DPDP Act 2023 compliant, and built on sovereign Indian infrastructure.",
+  description,
   keywords: [
-    "ZeroKnow Technologies", "ZeroKnowledge", "Privacy-first Software", "Secure SaaS India",
-    "DPDP Act 2023 compliance", "Zero-Knowledge Architecture", "AI-native Software",
-    "Cryptographic Security", "Data Sovereignty India", "MeitY Empanelled Hosting",
-    "Secure Document Intelligence", "Practice Management Software for CAs",
-    "Secure EMR for Doctors", "Legal Case Management India", "End-to-End Encryption",
-    "AES-256-GCM", "Shamir Secret Sharing", "Blockchain for Government",
-    "Secure Collaboration Platform", "Indian Data Residency", "Privacy AI",
-    "Handwritten OCR India", "Vernacular AI Search", "Secure Vault for MSMEs",
-    "SaaS", "Software", "Enterprise Security", "Data Protection", "Privacy by Design",
-    "Indian Tech Stack", "Sovereign Cloud", "Cybersecurity India", "Confidential Computing",
-    "Best privacy software India", "Most secure collaboration tool", "Trusted by CAs and Doctors",
-    "Affordable secure SaaS", "Top AI software for professionals", "Secure WhatsApp alternative",
-    "Encrypted file sharing India", "Privacy compliance tool", "Secure practice management",
-    "Digital transformation India", "Next-gen cybersecurity", "Indian software for Indian business",
-    "Professional grade security", "Zero trust architecture", "Secure data management",
-    "Enterprise grade AI", "Scalable secure software", "Reliable software for SMEs"
+    "Zeroknow Technologies",
+    "Zeroknow Technologies Private Limited",
+    "privacy-first software",
+    "AI products",
+    "product studio India",
+    "Mahaaan",
+    "Bhoo",
+    "DoqSeal",
   ],
-  authors: [{ name: "ZeroKnow Technologies" }],
-  creator: "ZeroKnow Technologies",
-  publisher: "ZeroKnow Technologies",
+  authors: [{ name: "Zeroknow Technologies" }],
+  creator: "Zeroknow Technologies",
+  publisher: "Zeroknow Technologies Private Limited",
   formatDetection: {
     email: false,
     address: false,
@@ -49,16 +44,16 @@ export const metadata: Metadata = {
     canonical: "/",
   },
   openGraph: {
-    title: "ZeroKnow Technologies | The Foundation of Digital Privacy",
-    description: "Built for those who need security the most. Professional software for India's trusted advisors.",
+    title: "Zeroknow Technologies | Privacy-first software & AI products",
+    description,
     url: "https://zeroknowtechnologies.com",
-    siteName: "ZeroKnow Technologies",
+    siteName: "Zeroknow Technologies",
     images: [
       {
         url: "/0-logo.png",
         width: 800,
         height: 800,
-        alt: "ZeroKnow Technologies Logo",
+        alt: "Zeroknow Technologies",
       },
     ],
     locale: "en_IN",
@@ -66,8 +61,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "ZeroKnow Technologies | Privacy-first Software",
-    description: "Cryptographically secure, AI-native software for Indian professionals and enterprises.",
+    title: "Zeroknow Technologies | Privacy-first software & AI products",
+    description,
     images: ["/0-logo.png"],
   },
   icons: {
@@ -94,10 +89,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html
-      lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
-    >
+    <html lang="en" className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}>
       <body className="min-h-full flex flex-col">{children}</body>
     </html>
   );
