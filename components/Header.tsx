@@ -10,7 +10,7 @@ const Chip = ({ children }: { children: React.ReactNode }) => (
 );
 
 const ticker =
-  "PRODUCT STUDIO ◆ PRIVACY-FIRST SOFTWARE ◆ AI PRODUCTS ◆ BUILT IN INDIA ◆ ZEROKNOW TECHNOLOGIES ◆ ";
+  "PRODUCT COMPANY ◆ PRIVACY-FIRST SOFTWARE ◆ AI PRODUCTS ◆ BUILT IN INDIA ◆ ZEROKNOW TECHNOLOGIES ◆ ";
 
 export const Header = () => {
   return (
@@ -48,10 +48,16 @@ export const Header = () => {
               Products
             </a>
             <a
-              href="#principles"
+              href="#audience"
               className="px-3.5 py-2 rounded-lg text-[var(--ink-2)] transition-colors hover:bg-[var(--bg-3)] hover:text-[var(--ink)]"
             >
-              Principles
+              Who it&apos;s for
+            </a>
+            <a
+              href="#build"
+              className="px-3.5 py-2 rounded-lg text-[var(--ink-2)] transition-colors hover:bg-[var(--bg-3)] hover:text-[var(--ink)]"
+            >
+              How we build
             </a>
             <a
               href="#company"
@@ -62,7 +68,7 @@ export const Header = () => {
           </div>
           <div className="flex items-center gap-2.5">
             <span className="hidden sm:flex">
-              <Chip>Product studio</Chip>
+              <Chip>Product company</Chip>
             </span>
             <a
               className="inline-flex items-center justify-center gap-2.5 px-[18px] py-[11px] rounded-lg text-[14px] font-medium tracking-[-0.005em] transition-all bg-[var(--accent)] text-[var(--bg)] border border-[var(--accent)] hover:-translate-y-[1px] hover:shadow-[0_8px_24px_-8px_var(--accent)]"

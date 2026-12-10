@@ -91,3 +91,11 @@ body {
   background: var(--accent);
   color: var(--bg);
 }
+
+summary {
+  list-style: none;
+}
+
+summary::-webkit-details-marker {
+  display: none;
+}

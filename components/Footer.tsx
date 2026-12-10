@@ -1,7 +1,7 @@
 import React from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { products, statusLabel } from "@/data/products";
+import { products } from "@/data/products";
 
 export const Footer = () => {
   return (
@@ -23,8 +23,8 @@ export const Footer = () => {
               </div>
             </Link>
             <p className="text-[14px] leading-[1.6] text-[var(--ink-2)] max-w-[340px]">
-              Zeroknow Technologies Private Limited is a product studio in India. We build privacy-first software
-              and AI products.
+              Zeroknow is a product company in India. We build privacy-first software and AI products for businesses
+              and people.
             </p>
           </div>
           <div>
@@ -42,9 +42,6 @@ export const Footer = () => {
                     className="text-[14px] text-[var(--ink-2)] hover:text-[var(--accent)] transition-colors"
                   >
                     {product.name}
-                    {product.status === "sunset" ? (
-                      <span className="text-[var(--warn)]"> · {statusLabel.sunset}</span>
-                    ) : null}
                   </a>
                 </li>
               ))}
@@ -56,8 +53,23 @@ export const Footer = () => {
             </h5>
             <ul className="list-none flex flex-col gap-2.5">
               <li>
-                <a href="#principles" className="text-[14px] text-[var(--ink-2)] hover:text-[var(--accent)] transition-colors">
-                  Principles
+                <a href="#areas" className="text-[14px] text-[var(--ink-2)] hover:text-[var(--accent)] transition-colors">
+                  What we build
+                </a>
+              </li>
+              <li>
+                <a href="#audience" className="text-[14px] text-[var(--ink-2)] hover:text-[var(--accent)] transition-colors">
+                  Who it&apos;s for
+                </a>
+              </li>
+              <li>
+                <a href="#build" className="text-[14px] text-[var(--ink-2)] hover:text-[var(--accent)] transition-colors">
+                  How we build
+                </a>
+              </li>
+              <li>
+                <a href="#technology" className="text-[14px] text-[var(--ink-2)] hover:text-[var(--accent)] transition-colors">
+                  Technology
                 </a>
               </li>
               <li>
@@ -66,8 +78,8 @@ export const Footer = () => {
                 </a>
               </li>
               <li>
-                <a href="#products" className="text-[14px] text-[var(--ink-2)] hover:text-[var(--accent)] transition-colors">
-                  Portfolio
+                <a href="#faq" className="text-[14px] text-[var(--ink-2)] hover:text-[var(--accent)] transition-colors">
+                  FAQ
                 </a>
               </li>
               <li>
@@ -120,7 +132,7 @@ export const Footer = () => {
               Built in India
             </span>
             <span className="inline-flex items-center gap-2 before:content-[''] before:w-1.5 before:h-1.5 before:rounded-full before:bg-[var(--accent)] before:shadow-[0_0_8px_var(--accent)]">
-              Product studio
+              Product company
             </span>
             <span className="inline-flex items-center gap-2 before:content-[''] before:w-1.5 before:h-1.5 before:rounded-full before:bg-[var(--accent)] before:shadow-[0_0_8px_var(--accent)]">
               Privacy-first

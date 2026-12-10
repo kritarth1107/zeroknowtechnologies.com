@@ -13,27 +13,32 @@ const geistMono = Geist_Mono({
 });
 
 const description =
-  "Zeroknow Technologies Private Limited is a product studio in India. We build privacy-first software and AI products, including Mahajaan and Bhoo. DoqSeal is a past product.";
+  "Zeroknow is a product company in India. We build privacy-first software and AI products: Mahajaan retail ERP for shops, Bhoo land plot maps, and DoqSeal document intelligence.";
 
 export const metadata: Metadata = {
   title: {
-    default: "Zeroknow Technologies | Privacy-first software & AI products",
+    default: "Zeroknow Technologies | Privacy-first software and AI products for India",
     template: "%s | Zeroknow Technologies",
   },
   description,
   keywords: [
     "Zeroknow Technologies",
-    "Zeroknow Technologies Private Limited",
     "privacy-first software",
-    "AI products",
-    "product studio India",
+    "AI products India",
+    "retail ERP",
+    "GST billing",
+    "party khata",
     "Mahajaan",
+    "land plot map",
+    "cadastral map",
     "Bhoo",
+    "document intelligence",
     "DoqSeal",
+    "Hindi English AI",
   ],
   authors: [{ name: "Zeroknow Technologies" }],
   creator: "Zeroknow Technologies",
-  publisher: "Zeroknow Technologies Private Limited",
+  publisher: "Zeroknow Technologies",
   formatDetection: {
     email: false,
     address: false,
@@ -44,7 +49,7 @@ export const metadata: Metadata = {
     canonical: "/",
   },
   openGraph: {
-    title: "Zeroknow Technologies | Privacy-first software & AI products",
+    title: "Zeroknow Technologies | Privacy-first software and AI products for India",
     description,
     url: "https://zeroknowtechnologies.com",
     siteName: "Zeroknow Technologies",
@@ -61,7 +66,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Zeroknow Technologies | Privacy-first software & AI products",
+    title: "Zeroknow Technologies | Privacy-first software and AI products for India",
     description,
     images: ["/0-logo.png"],
   },

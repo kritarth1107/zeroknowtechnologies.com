@@ -21,7 +21,7 @@ export default function NotFound() {
             className="mt-10 inline-flex items-center justify-center gap-2.5 px-[18px] py-[11px] rounded-lg text-[14px] font-medium tracking-[-0.005em] transition-all bg-[var(--accent)] text-[var(--bg)] border border-[var(--accent)] hover:-translate-y-[1px]"
             href="/"
           >
-            Back to the studio <span className="font-mono">→</span>
+            Back home <span className="font-mono">→</span>
           </Link>
         </div>
       </main>

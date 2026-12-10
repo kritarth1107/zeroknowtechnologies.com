@@ -1,4 +1,4 @@
-export type ProductStatus = "live" | "sunset" | "next";
+export type ProductStatus = "live" | "next";
 
 export type Product = {
   id: string;
@@ -42,9 +42,9 @@ export const products: Product[] = [
     name: "DoqSeal",
     tagline: "Document intelligence for organisations.",
     description:
-      "A B2B product for diagnostic centres and operations teams. People created organisations and projects, uploaded PDFs and images, and an AI pipeline turned those files into structured data they could search and chat with. English and Hindi OCR were part of that pipeline. DoqSeal is closed and will not be revived.",
+      "Document intelligence for organisations, including diagnostic centres and operations teams. People create organisations and projects, upload PDFs and images, and an AI pipeline turns those files into structured data they can search and chat with. English and Hindi OCR are part of that pipeline.",
     category: "Document intelligence",
-    status: "sunset",
+    status: "live",
     href: "https://doqseal.com",
     logo: "/products/doqseal.svg",
     tags: ["Diagnostic centres", "PDF & image extraction", "English & Hindi OCR"],
@@ -55,13 +55,12 @@ export const products: Product[] = [
     tagline: "What we're building next.",
     description:
       "New products are in progress. Each one will be added here, with a name, a description and a link, when there is something public to share.",
-    category: "Studio",
+    category: "Next",
     status: "next",
   },
 ];
 
 export const statusLabel: Record<ProductStatus, string> = {
   live: "Live",
-  sunset: "Sunset",
   next: "Next",
 };
