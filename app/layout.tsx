@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 const description =
-  "Zeroknow Technologies Private Limited is a product studio in India. We build privacy-first software and AI products, including Mahaaan and Bhoo. DoqSeal is a past product.";
+  "Zeroknow Technologies Private Limited is a product studio in India. We build privacy-first software and AI products, including Mahajaan and Bhoo. DoqSeal is a past product.";
 
 export const metadata: Metadata = {
   title: {
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     "privacy-first software",
     "AI products",
     "product studio India",
-    "Mahaaan",
+    "Mahajaan",
     "Bhoo",
     "DoqSeal",
   ],

@@ -14,14 +14,16 @@ export type Product = {
 
 export const products: Product[] = [
   {
-    id: "mahaaan",
-    name: "Mahaaan",
-    tagline: "A Zeroknow product.",
+    id: "mahajaan",
+    name: "Mahajaan",
+    tagline: "AI-powered retail ERP for Indian shops.",
     description:
-      "Mahaaan is part of the Zeroknow portfolio. A public description of the product was not available when this page was written.",
-    category: "Product",
+      "The retail ERP for kirana, electronics, and wholesale shops. Bill at the counter with GST invoices and POS, track stock down to the IMEI, and keep every party's khata. Ask Mahajaan AI in Hindi or English for sales, dues, and daily summaries.",
+    category: "Retail ERP",
     status: "live",
-    href: "https://mahaaan.com",
+    href: "https://mahajaan.com",
+    logo: "/products/mahajaan.png",
+    tags: ["GST billing & POS", "Inventory & IMEI", "Party khata"],
   },
   {
     id: "bhoo",

@@ -387,7 +387,7 @@ export default function HomePage() {
                 One company. A portfolio of products.
               </h3>
               <p className="text-[15px] leading-[1.6] text-[var(--ink-2)]">
-                Mahaaan and Bhoo are listed as live. DoqSeal is sunset: it has been shut down and will not be revived.
+                Mahajaan and Bhoo are listed as live. DoqSeal is sunset: it has been shut down and will not be revived.
                 Work that is still private stays off this page until there is a name and a link to publish.
               </p>
             </aside>
