@@ -1,0 +1,16 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "zeroknow-site",
+  "account_id": "4838fc0ae5aeefae7a8ff51e672b5c93",
+  "compatibility_date": "2026-12-10",
+  "assets": {
+    "directory": "./out",
+    "not_found_handling": "404-page"
+  },
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [
+    { "pattern": "zeroknowtechnologies.com", "custom_domain": true },
+    { "pattern": "www.zeroknowtechnologies.com", "custom_domain": true }
+  ]
+}
